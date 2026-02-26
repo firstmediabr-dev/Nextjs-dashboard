@@ -1,0 +1,82 @@
+[00:00:01.245] Server  LOG     ✓ Ready in 819ms
+[00:00:37.297] Server  LOG     ✓ Compiled in 475ms
+[00:03:58.853] Server  LOG     ✓ Compiled in 326ms
+[00:05:24.200] Server  LOG     ✓ Compiled in 318ms
+[00:05:40.335] Server  LOG     ✓ Compiled in 308ms
+[00:06:21.490] Server  LOG     ✓ Compiled in 308ms
+[00:06:49.310] Server  LOG     ✓ Compiled in 138ms
+[00:06:50.465] Browser ERROR   ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\Bruno\Documents\WORK\SITES-TEMPLATES\4_Dashboard\Nextjs\src\shadcn.css:1404:20: Unclosed bracket
+    [at Input.error (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unclosedBracket (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:579:22)]
+    [at Parser.other (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:425:35)]
+    [at Parser.parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx
+[00:06:50.465] Browser ERROR   ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\Bruno\Documents\WORK\SITES-TEMPLATES\4_Dashboard\Nextjs\src\shadcn.css:1404:20: Unclosed bracket
+    [at Input.error (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unclosedBracket (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:579:22)]
+    [at Parser.other (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:425:35)]
+    [at Parser.parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx
+[00:06:50.465] Browser ERROR   ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\Bruno\Documents\WORK\SITES-TEMPLATES\4_Dashboard\Nextjs\src\shadcn.css:1404:20: Unclosed bracket
+    [at Input.error (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unclosedBracket (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:579:22)]
+    [at Parser.other (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:425:35)]
+    [at Parser.parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx
+[00:06:51.451] Browser ERROR   ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+Error evaluating Node.js code
+CssSyntaxError: C:\Users\Bruno\Documents\WORK\SITES-TEMPLATES\4_Dashboard\Nextjs\src\shadcn.css:1404:21: Unclosed bracket
+    [at Input.error (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/input.js:135:16)]
+    [at Parser.unclosedBracket (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:579:22)]
+    [at Parser.other (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:425:35)]
+    [at Parser.parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parser.js:472:16)]
+    [at parse (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/parse.js:11:12)]
+    [at new LazyResult (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/lazy-result.js:165:16)]
+    [at Processor.process (turbopack:///[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/postcss/lib/processor.js:53:14)]
+    [at transform (turbopack:///[turbopack-node]/transforms/postcss.ts:70:51)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:92:29)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:115:11)]
+
+Import trace:
+  Browser:
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/shadcn.css
+    ./SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx
+[00:06:54.646] Server  LOG     ✓ Compiled in 994ms
+[00:06:55.014] Server  LOG     ✓ Compiled in 376ms
+[00:07:11.481] Server  LOG     ✓ Compiled in 387ms

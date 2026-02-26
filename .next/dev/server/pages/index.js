@@ -1,0 +1,11 @@
+var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/pages/index.js")
+R.c("server/chunks/ssr/a26be_next_f96b3755._.js")
+R.c("server/chunks/ssr/a26be_lodash_a126d768._.js")
+R.c("server/chunks/ssr/a26be_recharts_es6_8dcdc154._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__2c845b96._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__df5be2c3._.js")
+R.c("server/chunks/ssr/a26be_65ebc1e8._.js")
+R.c("server/chunks/ssr/[root-of-the-server]__13902cdb._.js")
+R.c("server/chunks/ssr/SITES-TEMPLATES_4_Dashboard_Nextjs_src_pages__app_tsx_6405666b._.js")
+R.m("[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/index.tsx [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_document.tsx [ssr] (ecmascript)\", INNER_APP => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx [ssr] (ecmascript)\" } [ssr] (ecmascript)")
+module.exports=R.m("[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/node_modules/next/dist/esm/build/templates/pages.js { INNER_PAGE => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/index.tsx [ssr] (ecmascript)\", INNER_DOCUMENT => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_document.tsx [ssr] (ecmascript)\", INNER_APP => \"[project]/SITES-TEMPLATES/4_Dashboard/Nextjs/src/pages/_app.tsx [ssr] (ecmascript)\" } [ssr] (ecmascript)").exports

@@ -1,0 +1,5 @@
+{
+  "/test-components": [
+    "static/chunks/pages/test-components.js"
+  ]
+}
